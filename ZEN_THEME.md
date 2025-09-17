@@ -537,6 +537,7 @@ html:not([data-theme="light"]) #sb-root {
 
         /* Positioning */
         margin-top: 4px !important;
+        margin-bottom: 4px !important;
       }
 
       /* Page title color */
