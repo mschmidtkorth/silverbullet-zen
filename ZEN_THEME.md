@@ -622,8 +622,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .sb-line-h1, .sb-line-h2, .sb-line-h3, .sb-line-h4, .sb-line-h5, .sb-line-h6 {
-/* Spacing */
-  margin: 1rem 0 1rem -1rem;
+/* Spacing - work-around for CodeMirror margin issue in Edge browser */
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;
+  line-height: 1.5;
+  margin: 0;
+  text-indent: -1rem;
 }
 
 .sb-line-h1:before, .sb-line-h2:before, .sb-line-h3:before, .sb-line-h4:before, .sb-line-h5:before, .sb-line-h6:before {
